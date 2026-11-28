@@ -1,3 +1,5 @@
-a = int(input("Print a number"))
-a+=5
-print(a)
+n = int(input("enter a number"))
+i = 1
+while i<=10:
+    print(i *n)
+    i+=1
